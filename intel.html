@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frenchloveria</title>
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <div class="left">
+        <button onclick="toggleMode()" class="mode-btn">☀️ / 🌙</button>
+    </div>
+
+    <div class="logo">Frenchloveria</div>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#levels">Levels</a>
+        <a href="#faculty">Faculty</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="overlay">
+        <h1>Master French with Confidence 🇫🇷</h1>
+        <p>From A1 to C2 • CBSE • ICSE • International Boards</p>
+        <button onclick="scrollToContact()">Join Now</button>
+    </div>
+</section>
+
+<!-- SLIDER -->
+<section class="slider">
+    <img id="slide" src="image1.jpg">
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="card">
+    <h2>About Frenchloveria</h2>
+    <p>
+        Frenchloveria is a premium French learning institute focused on clarity, fluency, 
+        and real-world communication. Our structured programs help students master French 
+        with confidence and ease.
+    </p>
+</section>
+
+<!-- LEVELS -->
+<section id="levels" class="card">
+    <h2>Courses & Levels</h2>
+
+    <div class="grid">
+        <div class="box">A1</div>
+        <div class="box">A2</div>
+        <div class="box">B1</div>
+        <div class="box">B2</div>
+        <div class="box">C1</div>
+        <div class="box">C2</div>
+    </div>
+
+    <p>CBSE • ICSE • RBSE • International Boards (Grades 4–12)</p>
+</section>
+
+<!-- FACULTY -->
+<section id="faculty" class="card">
+    <h2>Meet Our Faculty</h2>
+
+    <img src="faculty.jpg" class="faculty-img">
+
+    <h3>Dr. Shikha Agarwal</h3>
+
+    <p>
+        Dr. Shikha Agarwal is a distinguished faculty member at Frenchloveria, bringing with her 
+        an impressive academic background and over 15 years of rich teaching experience. Hailing 
+        from Jaipur, she holds a Ph.D., MBA, and M.Com. As a B2-qualified French professional, 
+        she combines academic excellence with linguistic expertise to deliver exceptional learning.
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="card">
+    <h2>Contact Us</h2>
+
+    <img src="contact.jpg" class="contact-img">
+
+    <div class="links">
+        <a href="mailto:frenchloveria@gmail.com">📧 Email</a>
+        <a href="https://whatsapp.com/channel/0029Vam35eT0LKZMT99Y0t2Y" target="_blank">WhatsApp</a>
+        <a href="https://youtube.com/@frenchlouvre?si=cCRQuRvYFZhFGAA-" target="_blank">YouTube</a>
+        <a href="https://www.facebook.com/share/1An4u92apL/?mibextid=wwXIfr" target="_blank">Facebook</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 Frenchloveria | Learn French Smartly 🇫🇷
+</footer>
+
+<script>
+let images = ["image1.jpg", "image2.jpg", "image3.jpg"];
+let i = 0;
+
+setInterval(() => {
+    i = (i + 1) % images.length;
+    document.getElementById("slide").src = images[i];
+}, 2500);
+
+function toggleMode() {
+    document.body.classList.toggle("dark");
+}
+
+function scrollToContact() {
+    document.getElementById("contact").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
